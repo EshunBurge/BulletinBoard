@@ -1,0 +1,23 @@
+{
+  "name": "Bulletin Board",
+  "short_name": "Bulletin",
+  "description": "Find volunteer and internship opportunities near you, matched to your interests, ambitions and availability.",
+  "id": "./",
+  "start_url": "./#/discover",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#ffddf4",
+  "theme_color": "#ff85a9",
+  "categories": ["education", "productivity", "social"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Discover", "url": "./#/discover", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "My Board", "url": "./#/board", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Post an opportunity", "url": "./#/post", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

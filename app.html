@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The app — Bulletin Board</title>
+  <meta name="claude:search" content="Marketing website for Bulletin Board, a free student app that finds volunteer, internship, event and leadership opportunities ranked by a transparent match score. The hero is a cork bulletin board where a hand pins flyers up; below are how it works, app previews, a live match demo, features, the story and an FAQ.">
+  <meta name="description" content="Bulletin Board is an installable progressive web app that works offline.">
+  <meta name="theme-color" content="#f4f1eb">
+  <link rel="icon" href="app/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="app/icons/apple-touch-icon.png">
+  <link rel="preload" href="app/fonts/barlow-condensed-latin-800-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav" id="nav">
+  <a class="brand" href="index.html" aria-label="Bulletin Board, home"><span class="wordmark">Bulletin</span><svg class="brand-pin" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 6a15 15 0 0 0-15 15c0 11 15 29 15 29s15-18 15-29A15 15 0 0 0 24 6z"/><circle cx="24" cy="21" r="5.5"/><path d="M40 30a13 13 0 0 1 10 12c0 9-10 18-10 18" opacity=".55"/></svg></a>
+  <nav aria-label="Pages" class="links" id="links"><a href="how-it-works.html">How it works</a><a href="app.html" aria-current="page">The app</a><a href="algorithm.html">The algorithm</a><a href="faq.html">FAQ</a><a class="btn primary sm mobile-only" href="app/index.html">Open the app</a></nav>
+  <a class="btn primary sm desk-only" href="app/index.html">Open the app</a>
+  <button class="menu-btn" id="menuBtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="links"><span></span><span></span><span></span></button>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+</header>
+<main id="main">
+<section class="pagehero"><div class="wrap narrow center"><p class="eyebrow-l">The app</p><h1>Installs like an app. Opens in a blink.</h1><p class="sub">Bulletin Board is a progressive web app: no app store needed. Open it in your browser, tap “Install” or “Add to Home Screen”, and it keeps working without a connection.</p></div></section><section class="sec alt gallery" id="app">
+  <div class="wrap">
+    
+    <div class="phones" id="phones">
+      <figure class="phone" style="--i:0"><div class="screen"><img src="site/img/app-discover.webp" width="390" height="844" alt="Discover screen: a feed of opportunities, each with a match percentage ring and a pin button" loading="lazy"></div><figcaption><b>Discover</b><span>Ranked by match, filtered your way.</span></figcaption></figure>
+      <figure class="phone" style="--i:1"><div class="screen"><img src="site/img/app-detail.webp" width="390" height="844" alt="Listing detail with the match score and why it matched" loading="lazy"></div><figcaption><b>See why</b><span>Open any score to see its parts.</span></figcaption></figure>
+      <figure class="phone" style="--i:2"><div class="screen"><img src="site/img/app-board.webp" width="390" height="844" alt="My Board with Saved, Applied, Going and Done columns" loading="lazy"></div><figcaption><b>My Board</b><span>Saved, Applied, Going, Done.</span></figcaption></figure>
+    </div>
+  </div>
+</section><section class="sec"><div class="wrap narrow"><h2 class="center">Install it in two taps</h2><div class="installs"><div class="card"><h3>iPhone</h3><p>Open the app in Safari, tap Share, then “Add to Home Screen”.</p></div><div class="card"><h3>Android</h3><p>Open it in Chrome and tap “Install app” when it appears.</p></div><div class="card"><h3>Computer</h3><p>In Chrome or Edge, use the install icon in the address bar.</p></div></div></div></section><section class="sec finale">
+  <div class="wrap narrow center" data-reveal>
+    <h2>Ready to pin your first one?</h2>
+    <p>It takes a minute to set up and nothing to install first.</p>
+    <p><a class="btn primary lg" href="app/index.html">Open Bulletin Board</a></p>
+  </div>
+</section>
+</main>
+<footer class="foot"><div class="wrap row"><span class="brand small"><span class="wordmark">Bulletin</span></span><span>Made by <a href="https://eshun.net" target="_blank" rel="noopener noreferrer">Eshun Burge</a></span><a href="#top">Back to top ↑</a></div></footer>
+<script type="module" src="site/site.js"></script>
+</body>
+</html>

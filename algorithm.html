@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The algorithm — Bulletin Board</title>
+  <meta name="claude:search" content="Marketing website for Bulletin Board, a free student app that finds volunteer, internship, event and leadership opportunities ranked by a transparent match score. The hero is a cork bulletin board where a hand pins flyers up; below are how it works, app previews, a live match demo, features, the story and an FAQ.">
+  <meta name="description" content="Try the real matching algorithm: eight visible score factors, live re-ranking.">
+  <meta name="theme-color" content="#f4f1eb">
+  <link rel="icon" href="app/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="app/icons/apple-touch-icon.png">
+  <link rel="preload" href="app/fonts/barlow-condensed-latin-800-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav" id="nav">
+  <a class="brand" href="index.html" aria-label="Bulletin Board, home"><span class="wordmark">Bulletin</span><svg class="brand-pin" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 6a15 15 0 0 0-15 15c0 11 15 29 15 29s15-18 15-29A15 15 0 0 0 24 6z"/><circle cx="24" cy="21" r="5.5"/><path d="M40 30a13 13 0 0 1 10 12c0 9-10 18-10 18" opacity=".55"/></svg></a>
+  <nav aria-label="Pages" class="links" id="links"><a href="how-it-works.html">How it works</a><a href="app.html">The app</a><a href="algorithm.html" aria-current="page">The algorithm</a><a href="faq.html">FAQ</a><a class="btn primary sm mobile-only" href="app/index.html">Open the app</a></nav>
+  <a class="btn primary sm desk-only" href="app/index.html">Open the app</a>
+  <button class="menu-btn" id="menuBtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="links"><span></span><span></span><span></span></button>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+</header>
+<main id="main">
+<section class="pagehero"><div class="wrap narrow center"><p class="eyebrow-l">The algorithm</p><h1>No black box. Try the real thing.</h1><p class="sub">Every listing is scored out of 100 from eight visible parts. Change the profile below and watch the real ranking code, the same file the app runs, re-sort the board.</p></div></section><section class="sec algo" id="algorithm">
+  <div class="wrap">
+    
+    <div class="legend" id="legend"></div>
+    <div class="demo">
+      <form class="controls" id="controls" onsubmit="return false">
+        <fieldset><legend>Interests</legend><div class="chips" id="c-interests"></div></fieldset>
+        <fieldset><legend>Ambitions</legend><div class="chips" id="c-ambitions"></div></fieldset>
+        <fieldset><legend>Free times</legend><div class="chips" id="c-avail"></div></fieldset>
+        <div class="row2">
+          <label>Where you are<select id="c-city"></select></label>
+          <label>Travel up to <output id="c-radius-out">25 miles</output><input type="range" id="c-radius" min="5" max="100" step="5" value="25"></label>
+        </div>
+        <label class="check"><input type="checkbox" id="c-learn"><span>Pretend I’ve been pinning environment events <small>(turns on the “Your history” factor)</small></span></label>
+      </form>
+      <ol class="ranked" id="ranked" aria-live="polite"></ol>
+    </div>
+    <div class="under">
+      <article class="card"><h3>Keywords, not just tags</h3><p>Your interests, ambitions and bio become search terms, matched against each listing’s text with <b>BM25</b>, the ranking formula behind many search engines. Rare words count for more.</p></article>
+      <article class="card" style="--i:1"><h3>It learns your taste</h3><p>Pin, apply to or finish something and similar listings nudge up. Hide something and they nudge down. It’s worth at most six points, so it can’t trap you in a bubble.</p></article>
+      <article class="card" style="--i:2"><h3>A varied top of the feed</h3><p>A re-ranking pass breaks near-ties so your first dozen results aren’t all the same kind of thing from the same organization.</p></article>
+      <article class="card" style="--i:3"><h3>Timing matters</h3><p>Events starting this week and deadlines closing soon float up a little, and anything already over drops off the board.</p></article>
+    </div>
+  </div>
+</section><section class="sec finale">
+  <div class="wrap narrow center" data-reveal>
+    <h2>Ready to pin your first one?</h2>
+    <p>It takes a minute to set up and nothing to install first.</p>
+    <p><a class="btn primary lg" href="app/index.html">Open Bulletin Board</a></p>
+  </div>
+</section>
+</main>
+<footer class="foot"><div class="wrap row"><span class="brand small"><span class="wordmark">Bulletin</span></span><span>Made by <a href="https://eshun.net" target="_blank" rel="noopener noreferrer">Eshun Burge</a></span><a href="#top">Back to top ↑</a></div></footer>
+<script type="module" src="site/site.js"></script>
+</body>
+</html>

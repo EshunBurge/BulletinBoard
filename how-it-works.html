@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How it works — Bulletin Board</title>
+  <meta name="claude:search" content="Marketing website for Bulletin Board, a free student app that finds volunteer, internship, event and leadership opportunities ranked by a transparent match score. The hero is a cork bulletin board where a hand pins flyers up; below are how it works, app previews, a live match demo, features, the story and an FAQ.">
+  <meta name="description" content="How Bulletin Board turns a one-minute profile into a ranked board of opportunities.">
+  <meta name="theme-color" content="#f4f1eb">
+  <link rel="icon" href="app/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="app/icons/apple-touch-icon.png">
+  <link rel="preload" href="app/fonts/barlow-condensed-latin-800-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav" id="nav">
+  <a class="brand" href="index.html" aria-label="Bulletin Board, home"><span class="wordmark">Bulletin</span><svg class="brand-pin" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 6a15 15 0 0 0-15 15c0 11 15 29 15 29s15-18 15-29A15 15 0 0 0 24 6z"/><circle cx="24" cy="21" r="5.5"/><path d="M40 30a13 13 0 0 1 10 12c0 9-10 18-10 18" opacity=".55"/></svg></a>
+  <nav aria-label="Pages" class="links" id="links"><a href="how-it-works.html" aria-current="page">How it works</a><a href="app.html">The app</a><a href="algorithm.html">The algorithm</a><a href="faq.html">FAQ</a><a class="btn primary sm mobile-only" href="app/index.html">Open the app</a></nav>
+  <a class="btn primary sm desk-only" href="app/index.html">Open the app</a>
+  <button class="menu-btn" id="menuBtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="links"><span></span><span></span><span></span></button>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+</header>
+<main id="main">
+<section class="pagehero"><div class="wrap narrow center"><p class="eyebrow-l">How it works</p><h1>From “where do I start?” to done, in three steps.</h1><p class="sub">Set up your profile once. Bulletin Board does the searching, ranking and remembering.</p></div></section><section class="sec how" id="how">
+  <div class="wrap">
+    
+    <div class="steps" id="steps">
+      <svg class="yarn" id="yarn" aria-hidden="true"><path id="yarnPath" d="" fill="none" stroke="#e0356b" stroke-width="3" stroke-linecap="round"/></svg>
+      <article class="step" style="--i:0"><i class="pin"></i><span class="num">1</span><h3>Tell it who you are</h3><p>Pick your interests and ambitions, tick the times you’re free, and set how far you’ll travel. It takes about a minute.</p></article>
+      <article class="step" style="--i:1"><i class="pin c-blue"></i><span class="num">2</span><h3>Get a ranked board</h3><p>Every listing gets a score from 0 to 100. Open one to see exactly which factors earned the points.</p></article>
+      <article class="step" style="--i:2"><i class="pin c-yellow"></i><span class="num">3</span><h3>Pin it. Show up. Log it.</h3><p>Move listings from Saved to Applied to Going to Done, add your hours, and download a service-hours log when a form asks.</p></article>
+    </div>
+  </div>
+</section><section class="sec alt features" id="features">
+  <div class="wrap">
+    
+    <div class="statrow" hidden>
+      <div class="stat"><strong data-count="8">0</strong><span>score factors you can inspect</span></div>
+      <div class="stat" style="--i:1"><strong data-count="4">0</strong><span>kinds of opportunity</span></div>
+      <div class="stat" style="--i:2"><strong data-count="100" data-suffix="%">0</strong><span>of your data stays in your browser</span></div>
+    </div>
+    <div class="grid">
+      <article class="feat"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 17l4 4 4-4M12 12v9"/><path d="M20.9 18.1A5 5 0 0 0 18 9h-1.3A8 8 0 1 0 3 16.3"/></svg></span><h3>Works offline</h3><p>After the first visit the app is saved on your device, so your board opens on the bus, at school, anywhere.</p></article>
+      <article class="feat" style="--i:1"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 6.5V12l3.5 2"/></svg></span><h3>Service-hours log</h3><p>Log hours when you finish something, then download a CSV when a school or scholarship form asks for it.</p></article>
+      <article class="feat" style="--i:2"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></svg></span><h3>Post and share</h3><p>Running a club event? Post it, then share a link. Anyone who opens it can add the listing to their own board.</p></article>
+      <article class="feat" style="--i:3"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1.2"/></svg></span><h3>Bring your own feed</h3><p>Schools and nonprofits can publish a JSON file of opportunities. Paste its address in Settings and those listings join your feed.</p></article>
+      <article class="feat" style="--i:4"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="11" width="17" height="10.5" rx="2"/><path d="M7.5 11V7.5a4.5 4.5 0 0 1 9 0V11"/></svg></span><h3>Private by default</h3><p>Your profile and pins live in your browser. There’s no server holding your data, and you can export a backup any time.</p></article>
+      <article class="feat" style="--i:5"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></span><h3>Clubs and groups</h3><p>Add the clubs and teams you’re in, and listings for those groups get a boost in your ranking.</p></article>
+    </div>
+    <details class="code"><summary>What a listings feed looks like</summary>
+<pre><code>{
+  "name": "Lakeside High Service Board",
+  "opportunities": [{
+    "title": "Saturday Food Pantry Helper",
+    "org": "Riverside Pantry",
+    "type": "volunteer",
+    "desc": "Sort donations and pack boxes.",
+    "interests": ["Hunger &amp; Housing", "Community Service"],
+    "slots": [{ "day": "sat", "part": "morning" }],
+    "place": { "name": "Riverside Hall", "address": "1200 Riverside Dr", "lat": 27.52, "lng": -82.57 },
+    "hours": 3
+  }]
+}</code></pre></details>
+  </div>
+</section><section class="sec finale">
+  <div class="wrap narrow center" data-reveal>
+    <h2>Ready to pin your first one?</h2>
+    <p>It takes a minute to set up and nothing to install first.</p>
+    <p><a class="btn primary lg" href="app/index.html">Open Bulletin Board</a></p>
+  </div>
+</section>
+</main>
+<footer class="foot"><div class="wrap row"><span class="brand small"><span class="wordmark">Bulletin</span></span><span>Made by <a href="https://eshun.net" target="_blank" rel="noopener noreferrer">Eshun Burge</a></span><a href="#top">Back to top ↑</a></div></footer>
+<script type="module" src="site/site.js"></script>
+</body>
+</html>

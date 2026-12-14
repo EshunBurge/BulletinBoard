@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bulletin Board — every opportunity, pinned in one place</title>
+  <meta name="claude:search" content="Marketing website for Bulletin Board, a free student app that finds volunteer, internship, event and leadership opportunities ranked by a transparent match score. The hero is a cork bulletin board where a hand pins flyers up; below are how it works, app previews, a live match demo, features, the story and an FAQ.">
+  <meta name="description" content="Bulletin Board helps students find volunteer and internship opportunities near them, ranked by a transparent match score. Free, installable, works offline.">
+  <meta name="theme-color" content="#f4f1eb">
+  <link rel="icon" href="app/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="app/icons/apple-touch-icon.png">
+  <link rel="preload" href="app/fonts/barlow-condensed-latin-800-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav" id="nav">
+  <a class="brand" href="index.html" aria-label="Bulletin Board, home"><span class="wordmark">Bulletin</span><svg class="brand-pin" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 6a15 15 0 0 0-15 15c0 11 15 29 15 29s15-18 15-29A15 15 0 0 0 24 6z"/><circle cx="24" cy="21" r="5.5"/><path d="M40 30a13 13 0 0 1 10 12c0 9-10 18-10 18" opacity=".55"/></svg></a>
+  <nav aria-label="Pages" class="links" id="links"><a href="how-it-works.html">How it works</a><a href="app.html">The app</a><a href="algorithm.html">The algorithm</a><a href="faq.html">FAQ</a><a class="btn primary sm mobile-only" href="app/index.html">Open the app</a></nav>
+  <a class="btn primary sm desk-only" href="app/index.html">Open the app</a>
+  <button class="menu-btn" id="menuBtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="links"><span></span><span></span><span></span></button>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+</header>
+<main id="main">
+<section class="hero" id="hero" aria-label="Welcome">
+  <div class="frame"><i class="screw tl"></i><i class="screw tr"></i><i class="screw bl"></i><i class="screw br"></i>
+    <div class="cork" id="board">
+      <div class="flyer f1" style="--d:1;--r:-5deg"><div class="paper white"><i class="pin"></i><p class="eyebrow">Saturday</p><h3 class="cond">Beach<br>Cleanup</h3><p class="small">8 AM · gloves &amp; bags provided</p></div></div>
+      <div class="flyer f3" style="--d:1.2;--r:4deg"><div class="paper dark"><i class="pin c-yellow"></i><p class="eyebrow">24 hours · all levels</p><h3 class="cond glow">Hack<br>Night</h3><p class="mono">&gt; build something<br>&gt; meet a team<br>&gt; free pizza</p></div></div>
+      <div class="flyer f5" style="--d:.8;--r:-7deg"><div class="paper cream"><i class="pin c-white"></i><p class="serif">Reading buddies wanted</p><p class="small">K–3 kids, Tue &amp; Thu after school. Training provided.</p></div></div>
+      <div class="flyer f6" style="--d:1.1;--r:6deg"><div class="paper blue"><i class="pin c-blue"></i><p class="eyebrow">Now hiring · 16+</p><p class="serif">Summer Lab Intern</p><p class="small">Water sampling &amp; a poster session.</p></div></div>
+      <div class="flyer f2" style="--d:.9;--r:5deg"><div class="paper round"><i class="pin c-red"></i><p class="cond">Swim<br>helpers</p><p class="small">Mondays 6 PM</p></div></div>
+      <div class="flyer f4" style="--d:.7;--r:-4deg"><div class="paper mural"><i class="pin c-green"></i><p class="cond">Mural<br>Day</p><div class="blocks" aria-hidden="true"><b></b><b></b><b></b><b></b></div><p class="small">Paint a whole block.</p></div></div>
+
+      <div class="indexcard" id="indexcard"><i class="pin big"></i>
+        <div class="logo-big"><span class="wordmark">Bulletin</span><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 6a15 15 0 0 0-15 15c0 11 15 29 15 29s15-18 15-29A15 15 0 0 0 24 6z"/><circle cx="24" cy="21" r="5.5"/><path d="M40 30a13 13 0 0 1 10 12c0 9-10 18-10 18" opacity=".55"/></svg></div>
+        <h1>Every opportunity, pinned in one place.</h1>
+        <p class="lede">Find volunteer work, internships, events and leadership roles near you, ranked by how well each one fits <em>you</em>.</p>
+        <div class="cta"><a class="btn primary lg" href="app/index.html">Open the app</a><a class="btn ghost lg" href="#how">See how it works</a></div>
+        <p class="fine">Free · installs on your phone · works offline</p>
+      </div>
+      
+    </div>
+  </div>
+</section><section class="sec intro"><div class="wrap">
+  <header class="sechead" data-reveal><p class="eyebrow-l">What it is</p><h2>One place for everything worth doing.</h2><p class="sub">Volunteering, internships, events and leadership roles are scattered across flyers, group chats and a dozen websites. Bulletin Board gathers them and ranks them for you.</p></header>
+  <div class="grid3">
+    <article class="feat" data-reveal><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7.5"/><path d="m20.5 20.5-4.2-4.2"/></svg></span><h3>Find</h3><p>Volunteer work, internships, events and leadership roles near you, in one feed you can search and filter.</p></article>
+    <article class="feat" data-reveal style="--i:1"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M3 12h18"/><circle cx="12" cy="12" r="9"/></svg></span><h3>Match</h3><p>Each listing gets a score out of 100 for your interests, goals, schedule and distance, and shows its work.</p></article>
+    <article class="feat" data-reveal style="--i:2"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><h3>Track</h3><p>Pin it, apply, go, and log your hours. Download a service-hours log when a form asks for one.</p></article>
+  </div>
+  <div class="statrow" style="margin-top:28px">
+  <div class="stat" data-reveal><strong data-count="8">0</strong><span>score factors you can inspect</span></div>
+  <div class="stat" data-reveal style="--i:1"><strong data-count="4">0</strong><span>kinds of opportunity</span></div>
+  <div class="stat" data-reveal style="--i:2"><strong data-count="100" data-suffix="%">0</strong><span>of your data stays in your browser</span></div></div>
+  </div></section><section class="sec alt how" id="how">
+  <div class="wrap">
+    <header class="sechead" data-reveal><p class="eyebrow-l">How it works</p><h2>Three steps from “where do I start?” to done.</h2><p class="sub">Set up your profile once. Bulletin Board does the searching, ranking and remembering.</p><p class="more"><a href="how-it-works.html">Learn more →</a></p></header>
+    
+    <div class="steps" id="steps">
+      <svg class="yarn" id="yarn" aria-hidden="true"><path id="yarnPath" d="" fill="none" stroke="#e0356b" stroke-width="3" stroke-linecap="round"/></svg>
+      <article class="step" style="--i:0"><i class="pin"></i><span class="num">1</span><h3>Tell it who you are</h3><p>Pick your interests and ambitions, tick the times you’re free, and set how far you’ll travel. It takes about a minute.</p></article>
+      <article class="step" style="--i:1"><i class="pin c-blue"></i><span class="num">2</span><h3>Get a ranked board</h3><p>Every listing gets a score from 0 to 100. Open one to see exactly which factors earned the points.</p></article>
+      <article class="step" style="--i:2"><i class="pin c-yellow"></i><span class="num">3</span><h3>Pin it. Show up. Log it.</h3><p>Move listings from Saved to Applied to Going to Done, add your hours, and download a service-hours log when a form asks.</p></article>
+    </div>
+  </div>
+</section><section class="sec gallery" id="app">
+  <div class="wrap">
+    <header class="sechead" data-reveal><p class="eyebrow-l">The app</p><h2>Installs like an app. Opens in a blink.</h2><p class="sub">A progressive web app: no app store needed, and it keeps working without a connection.</p><p class="more"><a href="app.html">See how to install →</a></p></header>
+    
+    <div class="phones" id="phones">
+      <figure class="phone" style="--i:0"><div class="screen"><img src="site/img/app-discover.webp" width="390" height="844" alt="Discover screen: a feed of opportunities, each with a match percentage ring and a pin button" loading="lazy"></div><figcaption><b>Discover</b><span>Ranked by match, filtered your way.</span></figcaption></figure>
+      <figure class="phone" style="--i:1"><div class="screen"><img src="site/img/app-detail.webp" width="390" height="844" alt="Listing detail with the match score and why it matched" loading="lazy"></div><figcaption><b>See why</b><span>Open any score to see its parts.</span></figcaption></figure>
+      <figure class="phone" style="--i:2"><div class="screen"><img src="site/img/app-board.webp" width="390" height="844" alt="My Board with Saved, Applied, Going and Done columns" loading="lazy"></div><figcaption><b>My Board</b><span>Saved, Applied, Going, Done.</span></figcaption></figure>
+    </div>
+  </div>
+</section><section class="sec alt" id="algo-home"><div class="wrap">
+  <header class="sechead" data-reveal><p class="eyebrow-l">The algorithm</p><h2>No black box. Eight visible parts.</h2><p class="sub">Every score is the sum of these factors, and the app shows you each one.</p><p class="more"><a href="algorithm.html">Try the live demo →</a></p></header>
+  <div class="weights" data-reveal>
+    <div class="w" style="--w:28;--c:#e0356b"><span>Interests</span><i></i><b>28</b></div>
+    <div class="w" style="--w:16;--c:#3b5bdb"><span>Schedule</span><i></i><b>16</b></div>
+    <div class="w" style="--w:16;--c:#2f7d6d"><span>Distance</span><i></i><b>16</b></div>
+    <div class="w" style="--w:14;--c:#7a4bb8"><span>Ambitions</span><i></i><b>14</b></div>
+    <div class="w" style="--w:14;--c:#f08aa8"><span>Keywords (BM25)</span><i></i><b>14</b></div>
+    <div class="w" style="--w:8;--c:#4a90e2"><span>Your groups</span><i></i><b>8</b></div>
+    <div class="w" style="--w:6;--c:#c9730a"><span>Your history</span><i></i><b>±6</b></div>
+    <div class="w" style="--w:4;--c:#1b1820"><span>Timing</span><i></i><b>4</b></div>
+  </div></div></section><section class="sec features" id="features">
+  <div class="wrap">
+    <header class="sechead" data-reveal><p class="eyebrow-l">Good to know</p><h2>Small things that matter.</h2><p class="sub">Built for students who are busy, offline, and careful with their data.</p></header>
+    
+    <div class="grid">
+      <article class="feat"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 17l4 4 4-4M12 12v9"/><path d="M20.9 18.1A5 5 0 0 0 18 9h-1.3A8 8 0 1 0 3 16.3"/></svg></span><h3>Works offline</h3><p>After the first visit the app is saved on your device, so your board opens on the bus, at school, anywhere.</p></article>
+      <article class="feat" style="--i:1"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 6.5V12l3.5 2"/></svg></span><h3>Service-hours log</h3><p>Log hours when you finish something, then download a CSV when a school or scholarship form asks for it.</p></article>
+      <article class="feat" style="--i:2"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></svg></span><h3>Post and share</h3><p>Running a club event? Post it, then share a link. Anyone who opens it can add the listing to their own board.</p></article>
+      <article class="feat" style="--i:3"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1.2"/></svg></span><h3>Bring your own feed</h3><p>Schools and nonprofits can publish a JSON file of opportunities. Paste its address in Settings and those listings join your feed.</p></article>
+      <article class="feat" style="--i:4"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="11" width="17" height="10.5" rx="2"/><path d="M7.5 11V7.5a4.5 4.5 0 0 1 9 0V11"/></svg></span><h3>Private by default</h3><p>Your profile and pins live in your browser. There’s no server holding your data, and you can export a backup any time.</p></article>
+      <article class="feat" style="--i:5"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></span><h3>Clubs and groups</h3><p>Add the clubs and teams you’re in, and listings for those groups get a boost in your ranking.</p></article>
+    </div>
+    
+  </div>
+</section><section class="sec alt faq" id="faq-home">
+  <div class="wrap narrow">
+    <header class="sechead" data-reveal><p class="eyebrow-l">FAQ</p><h2>Questions, answered.</h2><p class="sub"></p><p class="more"><a href="faq.html">All questions →</a></p></header>
+    
+    <div class="qa">
+      <details><summary>Are the listings real?</summary><p>The 22 built-in listings are clearly labeled “Sample” and use made-up organizations so you can try everything. Real ones come from people posting their own, share links from friends, and listing feeds from schools or nonprofits. You can switch the samples off in Settings.</p></details>
+      <details><summary>Do I need an account?</summary><p>You create one on your device so the app knows your profile and pins. It isn’t stored on a server, so there’s no password reset; save a backup from Settings to move it to another device.</p></details>
+      <details><summary>Where does my data go?</summary><p>It stays in your browser. The only network requests the app makes are an optional ZIP-code lookup and any listing feeds you choose to add.</p></details>
+      
+      
+    </div>
+  </div>
+</section><section class="sec finale">
+  <div class="wrap narrow center" data-reveal>
+    <h2>Ready to pin your first one?</h2>
+    <p>It takes a minute to set up and nothing to install first.</p>
+    <p><a class="btn primary lg" href="app/index.html">Open Bulletin Board</a></p>
+  </div>
+</section>
+</main>
+<footer class="foot"><div class="wrap row"><span class="brand small"><span class="wordmark">Bulletin</span></span><span>Made by <a href="https://eshun.net" target="_blank" rel="noopener noreferrer">Eshun Burge</a></span><a href="#top">Back to top ↑</a></div></footer>
+<script type="module" src="site/site.js"></script>
+</body>
+</html>

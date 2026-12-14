@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Bulletin Board — every opportunity, pinned in one place</title>
+  <meta name="claude:search" content="Bulletin Board is a pink, mobile-first app where students find volunteer, internship, event and leadership opportunities near them. Sign up, set interests and availability, browse a match-ranked feed, pin listings to a status board and log service hours. Resembles a volunteer matching or opportunity tracker app.">
+  <meta name="description" content="Bulletin Board helps students find volunteer and internship opportunities near them, matched to their interests, ambitions and availability.">
+  <meta name="theme-color" content="#ff85a9">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Bulletin">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="preload" href="fonts/barlow-condensed-latin-800-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <a class="skip" href="#view">Skip to content</a>
+  <div id="app" class="app">
+    <header class="top" id="top"></header>
+    <nav class="tabs" id="tabs" aria-label="Main"></nav>
+    <main id="view" tabindex="-1"></main>
+  </div>
+  <div id="toasts" class="toasts" role="status" aria-live="polite"></div>
+  <noscript><p style="padding:2rem;font-family:sans-serif">Bulletin Board needs JavaScript to run.</p></noscript>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
